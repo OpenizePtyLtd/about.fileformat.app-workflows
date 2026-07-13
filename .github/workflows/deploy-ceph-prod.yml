@@ -93,5 +93,5 @@ jobs:
       run: |
         hugo --config "./config/config-prod-fileformat-app.toml" deploy --target production-ceph --force --maxDeletes -1
       env:
-        AWS_ACCESS_KEY_ID: ${{ secrets.CEPH_ACCESS_KEY_QA }}
-        AWS_SECRET_ACCESS_KEY: ${{ secrets.CEPH_SECRET_KEY_QA }}
+        AWS_ACCESS_KEY_ID: ${{ secrets.CEPH_ACCESS_KEY }}
+        AWS_SECRET_ACCESS_KEY: ${{ secrets.CEPH_SECRET_KEY }}
